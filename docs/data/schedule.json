@@ -674,11 +674,6 @@
     "neutral": 0
    },
    {
-    "away": "LV",
-    "home": "SF",
-    "neutral": 0
-   },
-   {
     "away": "GB",
     "home": "NE",
     "neutral": 0
@@ -686,6 +681,11 @@
    {
     "away": "ARI",
     "home": "SEA",
+    "neutral": 0
+   },
+   {
+    "away": "LV",
+    "home": "SF",
     "neutral": 0
    },
    {
@@ -808,8 +808,8 @@
     "neutral": 0
    },
    {
-    "away": "JAX",
-    "home": "NYG",
+    "away": "PIT",
+    "home": "PHI",
     "neutral": 0
    },
    {
@@ -823,8 +823,8 @@
     "neutral": 0
    },
    {
-    "away": "PIT",
-    "home": "PHI",
+    "away": "JAX",
+    "home": "NYG",
     "neutral": 0
    },
    {
@@ -870,11 +870,6 @@
     "neutral": 0
    },
    {
-    "away": "LV",
-    "home": "CLE",
-    "neutral": 0
-   },
-   {
     "away": "BAL",
     "home": "HOU",
     "neutral": 0
@@ -882,6 +877,11 @@
    {
     "away": "NYG",
     "home": "IND",
+    "neutral": 0
+   },
+   {
+    "away": "TEN",
+    "home": "JAX",
     "neutral": 0
    },
    {
@@ -895,8 +895,8 @@
     "neutral": 0
    },
    {
-    "away": "TEN",
-    "home": "JAX",
+    "away": "NE",
+    "home": "LAC",
     "neutral": 0
    },
    {
@@ -910,8 +910,8 @@
     "neutral": 0
    },
    {
-    "away": "NE",
-    "home": "LAC",
+    "away": "LV",
+    "home": "CLE",
     "neutral": 0
    },
    {
